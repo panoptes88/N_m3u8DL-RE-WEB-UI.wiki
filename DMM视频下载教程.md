@@ -29,7 +29,7 @@
 <img width="3028" height="750" alt="image" src="https://github.com/user-attachments/assets/d186974c-f720-4328-bdcd-6a2d7a195542" />
 
 ### 五、ffmpeg压缩视频
-这里用CPU压制的，转成H265，一般压制完成后的视频在2G~4G之间，比源视频小很多
+这里用CPU压制的，转成H265，压制完成后的视频体积一般能减少50%左右
 ```
 """
 x265_encoder.py — 批量 H.265 视频转码工具
